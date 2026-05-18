@@ -1,0 +1,82 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Form Registrasi</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Form Registrasi</h1>
+
+    <form id="formRegistrasi">
+
+      <div class="input-group">
+        <label>NIK</label>
+        <input type="text" id="nik" placeholder="Masukkan NIK">
+      </div>
+
+      <div class="input-group">
+        <label>Nama</label>
+        <input type="text" id="nama" placeholder="Masukkan Nama">
+      </div>
+
+      <div class="input-group">
+        <label>Jenis Kelamin</label>
+
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="jk" value="Laki-laki">
+            Laki-laki
+          </label>
+
+          <label>
+            <input type="radio" name="jk" value="Perempuan">
+            Perempuan
+          </label>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Alamat</label>
+        <textarea id="alamat" placeholder="Masukkan Alamat"></textarea>
+      </div>
+
+      <div class="input-group">
+        <label>Tanggal Lahir</label>
+        <input type="date" id="tglLahir">
+      </div>
+
+      <div class="input-group">
+        <label>Agama</label>
+
+        <select id="agama">
+          <option value="">-- Pilih Agama --</option>
+          <option>Islam</option>
+          <option>Kristen</option>
+          <option>Katolik</option>
+          <option>Hindu</option>
+          <option>Buddha</option>
+          <option>Konghucu</option>
+        </select>
+      </div>
+
+      <button type="button" onclick="simpanData()">
+        Simpan / Proses
+      </button>
+
+    </form>
+
+    <div class="hasil" id="hasil"></div>
+
+  </div>
+
+  <!-- Link JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
